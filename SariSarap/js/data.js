@@ -1,0 +1,22 @@
+var products = [
+  {name: "Bananas, 1 kg", cat: "Fresh", price: 95, sale: 79, img: "bananas.jpg"},
+{name: "Tomatoes, 1 kg", cat: "Fresh", price: 80, sale: 0, img: "tomatoes.jpg"},
+  {name: "Carrots, 1 kg",cat: "Fresh",price: 90,sale: 72,img: "carrots.jpg"},
+  {name: "Whole chicken, 1 kg", cat: "Fresh", price: 210, sale: 0, img: "chicken.jpg"},
+ {name: "Bangus, 1 kg", cat: "Fresh", price: 240, sale: 199, img: "bangus.jpeg"},
+  {name: "Eggs, 2 trays of 30", cat: "Fresh", price: 570, sale: 0, img: "eggs.jpg"},
+  {name: "Jasmine rice, 10 kg", cat: "Pantry", price: 560, sale: 499, img: "jasmine-rice.jpg"},
+{name: "Spaghetti sauce, 1 pack", cat: "Pantry", price: 62, sale: 0, img: "spaghetti-sauce.png"},
+  {name: "Canned sardines, 155 g", cat: "Pantry", price: 24, sale: 0, img: "canned-sardines.jpg"},
+  {name: "Cooking oil, 1 L",cat: "Pantry", price: 112, sale: 99, img: "cooking-oil.jpeg"},
+    {name: "Sliced bread", cat: "Pantry", price: 68, sale: 0, img: "bread.jpg"},
+  {name: "Soy sauce, 1 L", cat: "Pantry", price: 85, sale: 0, img: "soy-sauce.jpg"},
+  {name: "Bottled water, 1 L", cat: "Beverages", price: 25, sale: 0, img: "bottled-water.jpg"},
+ {name: "Orange juice, 1.75 L", cat: "Beverages", price: 185, sale: 159, img: "orange-juice.jpg"},
+  {name: "3-in-1 coffee, 10 sachets", cat: "Beverages", price: 55, sale: 0, img: "coffee.jpg"},
+  {name: "Fresh milk, 250 mL", cat: "Beverages", price: 38, sale: 0, img: "milk.jpg"},
+{name: "Dishwashing liquid, 800 mL", cat: "Household", price: 95, sale: 0, img: "dishwashing.jpg"},
+  {name: "Laundry detergent, 1 bottle", cat: "Household", price: 245, sale: 209, img: "detergent.jpg"},
+  {name: "Tissue, 4 rolls", cat: "Household", price: 48, sale: 0, img: "tissue.jpg"},
+   {name: "Bath soap, 3 bars", cat: "Household", price: 84, sale: 69, img: "bath-soap.jpg"}
+];
